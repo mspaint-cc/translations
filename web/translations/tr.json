@@ -367,7 +367,7 @@
   "Landing.socialProof.averageRating": "Ortalama mspaint oylaması 5 üzerinden {rating}⭐",
   "Landing.socialProof.kardin": "Hatta **Kardin Hong** tarafından bile",
   "Landing.socialProof.reviews": "Kullanıcılarımız <mark>mspaint</mark> ile ilgili ne diyor. (Not: Dil İngilizcedir.)",
-  "Landing.socialProof.usedBy": "Şuana <count/>+ kişi tarafından kullanıldı",
+  "Landing.socialProof.usedBy": "Şuana kadar <count/>+ kişi tarafından kullanıldı",
   "SignIn.description": "Discord hesabınızı bağlayarak aboneliklerinizi yönetebilirsiniz",
   "SignIn.discord": "Discord ile Devam et",
   "SignIn.legal": "Devam etmeniz üzerinde <tos>Hizmet şartları</tos>mızı ve <tos><privacy>Gizlilik Politika</privacy></tos><privacy></privacy>mızı kabul etmiş olursunuz.",
