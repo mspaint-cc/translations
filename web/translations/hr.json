@@ -236,7 +236,7 @@
   "Dashboard.subscription.historyLifetime": "Lifetime",
   "Dashboard.subscription.historyTitle": "Povijest kupnje",
   "Dashboard.subscription.historyUnclaimed": "Nezatraženo",
-  "Dashboard.subscription.keySystemExpiredNotice": "Vaš freemium Key System key je istekao. Otvorite <key>Key System stranicu</key>, dovršite oglase, a zatim na stranici nagrade za oglase odaberite **Obnovi **(ne \"Dobijte novi key\" ako ste još uvijek u istoj sesiji).",
+  "Dashboard.subscription.keySystemExpiredNotice": "Vaš freemium Key System key je istekao.",
   "Dashboard.subscription.keySystemExpiredNoticeAfter": "Nakon toga kliknite na **Osvježi status** kako biste sinkronizirali svoj ključ. Koristite opciju **Iskoristi ili povežite key **ispod ako se vaš key promijenio ili imate serijski key za iskoristiti.",
   "Dashboard.subscription.keySystemKey": "Key System Key",
   "Dashboard.subscription.keySystemKeyExpired": "Key System Key (Istjeklo)",
