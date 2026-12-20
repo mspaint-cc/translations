@@ -3074,5 +3074,18 @@
     "You own %s of %s required blocks": "Possiedi %s dei blocchi necessari (%s)",
     "done": "fatto",
     "missing %s": "mancante %s",
-    "skipped %s": "saltato %s"
+    "skipped %s": "saltato %s",
+    "Drop Delay": "Ritardo Caduta",
+    "Enabling this will skip the warning dialog when you turn on a risky feature. Some of these features could get you potentially banned from the game! Are you sure you want to proceed?": "Abilitare questo salterà il dialogo di avviso quando attivi una funzione rischiosa. Alcune di queste funzionalità potrebbero farti rischiare di essere bannato dal gioco! Sei sicuro di voler procedere?",
+    "Lets the bobber fly for a set time before dropping it where it is. Set this to 0 to drop it under you.": "Fa volare il galleggiatore per un tempo determinato prima di farlo cadere. Impostalo a 0 per farlo cadere sotto di te.",
+    "Minecart Teleport has been disabled, it softlocks the game with the Seek Minecart anticheat bypass.": "Teletrasporto Minecart disattivato, blocca il gioco con il bypass dell'anticheat.",
+    "Risky features that normally ask for confirmation will enable instantly without a warning.": "Funzioni rischiose che di solito chiedono per una conferma verranno attivate instantaneamente senza un'avvertimento.",
+    "Skip Risky Feature Warnings": "Salta Avvertimenti Funzioni Rischiose",
+    "This key is blacklisted. Check the ban details on the user dashboard (mspaint.cc/dashboard).": "Questa chiave è nella blacklist. Controlla i dettagli del ban nella dashboard (mspaint.cc/dashboard)",
+    "You chose to ignore the warning for %q. Use mspaint at your own risk! We are not responsible for any lost progress, bans or warnings you may receive in the game.": "Hai ignorato l'avvertimento per %q. Non siamo responsabili per alcun ban che riceverai nel gioco.",
+    "You need to play the minecart minigame yourself.": "Devi fare il minigioco del minecart da solo.",
+    "[⚠️ Detected] mspaint is currently detected by the anticheat in %q! Please wait for us to update the script, thank you.": "[⚠️ Rilevato] mspaint è rilevato dall'anticheat in %q! Per favore aspetta per un aggiornamento.",
+    "[🔴 Disabled] mspaint is currently not working in %q! Please wait for us to update the script, thank you.": "[🔴 Disattivato] mspaint non funziona in %q! Per favore aspetta per un aggiornamento.",
+    "[🛑 Maintenance] mspaint is currently in maintenance in %q! Please wait for us to update the script, thank you.": "[🛑 Manutenzione] mspaint è in manutenzione in %q! Per favore aspetta per un aggiornamento.",
+    "[🟠 Use at own risk] You can continue using mspaint in %q, but we are not responsible for any lost progress, bans or warnings inside of the game.": "[🟠 Usa a tuo rischio] Puoi continuare ad usare mspaint in %q, ma non siamo responsabili per ban o avvertimenti nel gioco. "
 }
