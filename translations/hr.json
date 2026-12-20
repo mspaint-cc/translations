@@ -2656,5 +2656,18 @@
     "[mspaint]: Failed to initialize %q in %q": "[mspaint]: Neuspješno pokretanje %q u %q",
     "done": "učinjeno",
     "missing %s": "nedostaje %s",
-    "skipped %s": "preskočeno %s"
+    "skipped %s": "preskočeno %s",
+    "Drop Delay": "Kašnjenje pada",
+    "Enabling this will skip the warning dialog when you turn on a risky feature. Some of these features could get you potentially banned from the game! Are you sure you want to proceed?": "Omogućavanjem ove opcije preskočit ćete dijalog upozorenja kada uključite rizičnu značajku. Neke od tih značajki mogu dovesti do vašeg potencijalnog baniranja iz igre! Jeste li sigurni da želite nastaviti?",
+    "Lets the bobber fly for a set time before dropping it where it is. Set this to 0 to drop it under you.": "Dopušta plutajućem plovku da leti određeno vrijeme prije nego što ga ispusti na mjestu. Postavite ovo na 0 da ga ispusti ispod vas.",
+    "Minecart Teleport has been disabled, it softlocks the game with the Seek Minecart anticheat bypass.": "Minecart Teleport je onemogućen, on softlockira igru uz Seek Minecart anticheat bypass.",
+    "Risky features that normally ask for confirmation will enable instantly without a warning.": "Rizične značajke koje obično zahtijevaju potvrdu omogućit će se odmah bez upozorenja.",
+    "Skip Risky Feature Warnings": "Preskoči upozorenja o rizičnim značajkama",
+    "This key is blacklisted. Check the ban details on the user dashboard (mspaint.cc/dashboard).": "Ovaj key je stavljen na blacklist. Provjerite detalje zabrane na dashboard-u (mspaint.cc/dashboard).",
+    "You chose to ignore the warning for %q. Use mspaint at your own risk! We are not responsible for any lost progress, bans or warnings you may receive in the game.": "Odlučili ste zanemariti upozorenje za %q. Koristite mspaint na vlastitu odgovornost! Ne snosimo odgovornost za bilo kakav izgubljeni napredak, zabrane ili upozorenja koja možete dobiti u igri.",
+    "You need to play the minecart minigame yourself.": "Morate sami odigrati minigame s minecartom.",
+    "[⚠️ Detected] mspaint is currently detected by the anticheat in %q! Please wait for us to update the script, thank you.": "[⚠️ Detected] mspaint je trenutno otkriven od strane anticheata u %q! Molimo pričekajte da ažuriramo skriptu, hvala.",
+    "[🔴 Disabled] mspaint is currently not working in %q! Please wait for us to update the script, thank you.": "[🔴 Disabled] mspaint trenutno ne radi u %q! Molimo pričekajte da ažuriramo skriptu, hvala.",
+    "[🛑 Maintenance] mspaint is currently in maintenance in %q! Please wait for us to update the script, thank you.": "[🛑 Maintenance] mspaint je trenutno u održavanju u %q! Molimo pričekajte da ažuriramo skriptu, hvala.",
+    "[🟠 Use at own risk] You can continue using mspaint in %q, but we are not responsible for any lost progress, bans or warnings inside of the game.": "[🟠 Koristite na vlastitoj odgovornosti] Možete nastaviti koristiti mspaint u %q, ali nismo odgovorni za bilo kakav izgubljeni napredak, zabrane ili upozorenja unutar igre."
 }
