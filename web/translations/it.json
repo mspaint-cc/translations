@@ -139,6 +139,7 @@
   "Dashboard.feedback.deleteThreadTitle": "Elimina questo thread?",
   "Dashboard.feedback.description": "Segnalazioni bug e consigli per mspaint.",
   "Dashboard.feedback.details": "Dettagli",
+  "Dashboard.feedback.duplicateBanner": "Questo è un duplicato di <thread/>.",
   "Dashboard.feedback.duplicateHidden": "Questo è un duplicato di un altro thread.",
   "Dashboard.feedback.edit": "Modifica",
   "Dashboard.feedback.edited": "modificato",
