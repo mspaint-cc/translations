@@ -396,7 +396,7 @@
   "Dashboard.subscription.historyLifetime": "终身",
   "Dashboard.subscription.historyTitle": "购买力是",
   "Dashboard.subscription.historyUnclaimed": "未领取",
-  "Dashboard.subscription.keySystemExpiredNotice": "你的免费密钥系统密钥已过期。打开<key>密钥系统页面</key>，完成广告，然后在广告奖励页面使用续期（如果你仍然在同一个会话中，不要选择“获取新密钥”）。",
+  "Dashboard.subscription.keySystemExpiredNotice": "你的密钥已过期。",
   "Dashboard.subscription.keySystemExpiredNoticeAfter": "之后，点击**“刷新状态”**来同步你的密钥。如果你的密钥更改了或者你有新的序列号要兑换，可以使用下面的**“兑换”或“关联密钥”**。",
   "Dashboard.subscription.keySystemKey": "密钥系统密钥",
   "Dashboard.subscription.keySystemKeyExpired": "密钥系统密钥（已过期）",
