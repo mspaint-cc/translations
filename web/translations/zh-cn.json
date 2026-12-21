@@ -298,6 +298,7 @@
   "Dashboard.options.Crash": "崩溃",
   "Dashboard.options.Critical": "关键",
   "Dashboard.options.Detection": "检测",
+  "Dashboard.options.Error": "错误",
   "Dashboard.options.FirstTimeToday": "今天第一次",
   "Dashboard.options.GameSupport": "支持的游戏",
   "Dashboard.options.Major": "主要",
