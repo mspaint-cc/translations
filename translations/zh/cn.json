@@ -2237,5 +2237,18 @@
     "You own %s of %s required blocks": "你拥有 %s / %s 个所需方块",
     "done": "完成",
     "missing %s": "缺少 %s",
-    "skipped %s": "跳过 %s"
+    "skipped %s": "跳过 %s",
+    "Drop Delay": "掉落延迟",
+    "Enabling this will skip the warning dialog when you turn on a risky feature. Some of these features could get you potentially banned from the game! Are you sure you want to proceed?": "启用此功能将在你开启高风险功能时跳过警告对话框。其中一些功能可能会导致你被游戏封禁！你确定要继续吗？",
+    "Lets the bobber fly for a set time before dropping it where it is. Set this to 0 to drop it under you.": "让浮标飞一段时间，然后在原地放下。设为0则直接放在你下面。",
+    "Minecart Teleport has been disabled, it softlocks the game with the Seek Minecart anticheat bypass.": "矿车传送已被禁用，它会在使用寻矿车反作弊绕过时让游戏卡死。",
+    "Risky features that normally ask for confirmation will enable instantly without a warning.": "通常需要确认的高风险功能会在没有警告的情况下立即启用。",
+    "Skip Risky Feature Warnings": "跳过风险功能警告",
+    "This key is blacklisted. Check the ban details on the user dashboard (mspaint.cc/dashboard).": "这个密钥被拉入黑名单了。去仪表板查看封禁详情（mspaint.cc/dashboard）。",
+    "You chose to ignore the warning for %q. Use mspaint at your own risk! We are not responsible for any lost progress, bans or warnings you may receive in the game.": "你选择忽略 %q 的警告。使用 mspaint 风险自负！我们不对你在游戏中可能丢失的进度、封禁或警告负责。",
+    "You need to play the minecart minigame yourself.": "你需要自己玩矿车小游戏。",
+    "[⚠️ Detected] mspaint is currently detected by the anticheat in %q! Please wait for us to update the script, thank you.": "[⚠️ 检测到] 反作弊在 %q 中检测到 mspaint！请等待我们更新脚本，谢谢。",
+    "[🔴 Disabled] mspaint is currently not working in %q! Please wait for us to update the script, thank you.": "[🔴 已禁用] mspaint 目前在 %q 中无法使用！请等我们更新脚本，谢谢。",
+    "[🛑 Maintenance] mspaint is currently in maintenance in %q! Please wait for us to update the script, thank you.": "[🛑 维护] mspaint 目前在 %q 维护中！请等待我们更新脚本，谢谢。",
+    "[🟠 Use at own risk] You can continue using mspaint in %q, but we are not responsible for any lost progress, bans or warnings inside of the game.": "[🟠 自行承担风险] 你可以继续在 %q 使用 mspaint，但我们不对游戏内的任何进度丢失、封禁或警告负责。"
 }
