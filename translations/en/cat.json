@@ -2448,5 +2448,6 @@
     "done": "done, meow.",
     "missing %s": "missin' %s, nya.",
     "mspaint key": "mspaint key, purr.",
-    "skipped %s": "skipped %s, meow."
+    "skipped %s": "skipped %s, meow.",
+    "%s missing blocks are replaced with alternative blocks": "%s missin' bwocks awe wepwaced wif awtewnative bwocks, meow~"
 }
