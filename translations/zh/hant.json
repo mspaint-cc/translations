@@ -2423,5 +2423,17 @@
     "skipped %s": "已略過 %s",
     "I accept that I will not attempt to<br/>reverse engineer mspaint": "我同意我不會嘗試<br/>逆向工程mspaint。",
     "I accept to not run development tools<br/>when using mspaint": "我同意<br/>我在使用mspaint的時候不會運行開發工具。",
-    "Drop Delay": "延遲掉落"
+    "Drop Delay": "延遲掉落",
+    "Enabling this will skip the warning dialog when you turn on a risky feature. Some of these features could get you potentially banned from the game! Are you sure you want to proceed?": "啟用此選項後，當你開啟高風險功能時將略過警告對話框。其中部分功能可能導致你被遊戲封禁！你確定要繼續嗎？",
+    "Lets the bobber fly for a set time before dropping it where it is. Set this to 0 to drop it under you.": "讓浮標先飛行一段設定時間，再落到它所在的位置。設為 0 時會直接落在你腳下。",
+    "Minecart Teleport has been disabled, it softlocks the game with the Seek Minecart anticheat bypass.": "礦車傳送已被停用；搭配 Seek Minecart 反作弊繞過時會造成遊戲卡死（軟鎖）。",
+    "Risky features that normally ask for confirmation will enable instantly without a warning.": "原本會要求確認的高風險功能，將會立即啟用且不顯示警告。",
+    "Skip Risky Feature Warnings": "略過高風險功能警告",
+    "This key is blacklisted. Check the ban details on the user dashboard (mspaint.cc/dashboard).": "此金鑰已被列入黑名單。請至使用者儀表板（mspaint.cc/dashboard）查看封禁詳情。",
+    "You chose to ignore the warning for %q. Use mspaint at your own risk! We are not responsible for any lost progress, bans or warnings you may receive in the game.": "你選擇忽略 %q 的警告。使用 mspaint 的風險由你自行承擔！對於任何遺失的進度、封禁或你在遊戲中收到的警告，我們概不負責。",
+    "You need to play the minecart minigame yourself.": "你需要自己玩礦車小遊戲。",
+    "[⚠️ Detected] mspaint is currently detected by the anticheat in %q! Please wait for us to update the script, thank you.": "[⚠️ 已偵測] mspaint 目前在 %q 已被反作弊偵測到！請等待我們更新腳本，謝謝。",
+    "[🔴 Disabled] mspaint is currently not working in %q! Please wait for us to update the script, thank you.": "[🔴 已停用] mspaint 目前在 %q 無法運作！請等待我們更新腳本，謝謝。",
+    "[🛑 Maintenance] mspaint is currently in maintenance in %q! Please wait for us to update the script, thank you.": "[🛑 維護中] mspaint 目前在 %q 正在維護！請等待我們更新腳本，謝謝。",
+    "[🟠 Use at own risk] You can continue using mspaint in %q, but we are not responsible for any lost progress, bans or warnings inside of the game.": "[🟠 自行承擔風險] 你可以在 %q 繼續使用 mspaint，但對於遊戲內任何遺失的進度、封鎖或警告，我們概不負責。"
 }
