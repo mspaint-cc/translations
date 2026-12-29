@@ -38,5 +38,9 @@
   "Landing.socialProof.averageRating": "平均評分：{rating}",
   "Landing.socialProof.kardin": "甚至Kardin Hong（教主）",
   "Landing.socialProof.reviews": "以下是大家對<mark>mspaint</mark>的評價",
-  "Landing.socialProof.usedBy": "被超過<count/>的人使用"
+  "Landing.socialProof.usedBy": "被超過<count/>的人使用",
+  "SignIn.description": "鏈接你的dc以管理你的訂閱",
+  "SignIn.discord": "透過dc賬號登入",
+  "SignIn.legal": "繼續使用即代表同意<tos>《服務條款》</tos>及<privacy>《隱私政策》</privacy>。",
+  "SignIn.title": "登入"
 }
