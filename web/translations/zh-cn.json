@@ -277,7 +277,7 @@
   "Dashboard.hwid.description": "管理你mspaint的硬件ID",
   "Dashboard.hwid.locked": "已锁定",
   "Dashboard.hwid.lockedBanned": "锁定（已封禁）",
-  "Dashboard.hwid.recentlyReset": "最近重制",
+  "Dashboard.hwid.recentlyReset": "最近重置",
   "Dashboard.hwid.reset": "重置hwid",
   "Dashboard.hwid.status": "HWID状态",
   "Dashboard.hwid.title": "硬件ID",
